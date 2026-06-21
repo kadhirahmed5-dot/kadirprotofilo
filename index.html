@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Khadir | Coffee Designer</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#0d0b09;
+    color:#fff;
+}
+
+/* Navigation */
+nav{
+    position:fixed;
+    width:100%;
+    top:0;
+    display:flex;
+    justify-content:space-between;
+    padding:25px 8%;
+    background:rgba(0,0,0,0.6);
+    backdrop-filter:blur(12px);
+    z-index:100;
+}
+
+.logo{
+    color:#c89b6d;
+    font-size:30px;
+    font-weight:700;
+}
+
+nav a{
+    color:white;
+    margin-left:25px;
+    text-decoration:none;
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:#c89b6d;
+}
+
+/* Hero Section */
+.hero{
+    height:100vh;
+    background:
+    linear-gradient(rgba(0,0,0,.65),
+    rgba(0,0,0,.75)),
+    url("https://images.unsplash.com/photo-1495474472287-4d71bcdd2085");
+    
+    background-size:cover;
+    background-position:center;
+    
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+}
+
+.hero-content h1{
+    font-size:70px;
+    color:#d4a373;
+}
+
+.hero-content h3{
+    font-size:28px;
+    margin:15px;
+}
+
+.hero-content p{
+    font-size:20px;
+    max-width:700px;
+}
+
+.button{
+    display:inline-block;
+    margin-top:30px;
+    background:#d4a373;
+    color:black;
+    padding:15px 40px;
+    text-decoration:none;
+    border-radius:35px;
+    font-weight:600;
+    transition:0.4s;
+}
+
+.button:hover{
+    background:white;
+    transform:scale(1.08);
+}
+
+/* Sections */
+section{
+    padding:100px 10%;
+}
+
+.title{
+    text-align:center;
+    font-size:42px;
+    color:#d4a373;
+    margin-bottom:40px;
+}
+
+.card{
+    background:#1b1612;
+    padding:35px;
+    border-radius:20px;
+    margin:20px 0;
+    box-shadow:0 0 25px rgba(212,163,115,0.3);
+    transition:0.4s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+.grid{
+    display:grid;
+    grid-template-columns:
+    repeat(auto-fit, minmax(230px,1fr));
+    gap:25px;
+}
+
+.box{
+    background:#231d18;
+    padding:30px;
+    text-align:center;
+    border-radius:18px;
+    box-shadow:0 0 20px rgba(212,163,115,0.25);
+}
+
+/* Footer */
+footer{
+    background:black;
+    text-align:center;
+    padding:30px;
+    color:#c89b6d;
+}
+
+/* Mobile */
+@media(max-width:700px){
+
+.hero-content h1{
+    font-size:45px;
+}
+
+.hero-content h3{
+    font-size:22px;
+}
+
+nav{
+    flex-direction:column;
+    text-align:center;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<nav>
+
+<div class="logo">
+Khadir
+</div>
+
+<div>
+<a href="#about">About</a>
+<a href="#education">Education</a>
+<a href="#skills">Skills</a>
+<a href="#hobbies">Hobbies</a>
+<a href="#contact">Contact</a>
+</div>
+
+</nav>
+
+
+<!-- Hero -->
+
+<div class="hero">
+
+<div class="hero-content">
+
+<h1>Khadir</h1>
+
+<h3>Coffee Designer • Future Coffee Manager</h3>
+
+<p>
+Turning creativity, business, and passion for coffee
+into a successful future.
+</p>
+
+<a href="#about" class="button">
+Discover My Journey
+</a>
+
+</div>
+
+</div>
+
+
+<!-- About -->
+
+<section id="about">
+
+<h2 class="title">About Me</h2>
+
+<div class="card">
+
+Hello, my name is Khadir.
+I was born in 2005 and I am 20 years old.
+I live in Riyadh, Saudi Arabia.
+
+I study at Ethiopian International School Riyadh.
+I am passionate about coffee design, business, and creating beautiful coffee shop experiences.
+
+My dream is to become a successful Coffee Manager and grow my knowledge in leadership, customer experience, and the coffee industry.
+
+</div>
+
+</section>
+
+
+<!-- Education -->
+
+<section id="education">
+
+<h2 class="title">Education</h2>
+
+<div class="card">
+
+📚 Ethiopian International School Riyadh
+
+🎓 Continuing my studies while developing my business and coffee skills.
+
+</div>
+
+</section>
+
+
+<!-- Skills -->
+
+<section id="skills">
+
+<h2 class="title">
+My Strengths
+</h2>
+
+<div class="grid">
+
+<div class="box">
+☕ Coffee Design
+</div>
+
+<div class="box">
+💼 Business Thinking
+</div>
+
+<div class="box">
+👥 Team Leadership
+</div>
+
+<div class="box">
+🎨 Creativity
+</div>
+
+</div>
+
+</section>
+
+
+<!-- Hobbies -->
+
+<section id="hobbies">
+
+<h2 class="title">
+My Hobbies
+</h2>
+
+<div class="grid">
+
+<div class="box">
+⚽ Football
+</div>
+
+<div class="box">
+🏀 Basketball
+</div>
+
+<div class="box">
+☕ Coffee Making
+</div>
+
+<div class="box">
+🎨 Coffee Shop Design
+</div>
+
+</div>
+
+</section>
+
+
+<!-- Contact -->
+
+<section id="contact">
+
+<h2 class="title">
+Contact Me
+</h2>
+
+<div class="card">
+
+📞 Phone: 0577370180
+
+<br><br>
+
+📍 Riyadh, Saudi Arabia
+
+</div>
+
+</section>
+
+
+<footer>
+
+Khadir © 2026
+
+<br><br>
+
+"Coffee is not only a drink, it is an experience."
+
+</footer>
+
+
+</body>
+</html>
